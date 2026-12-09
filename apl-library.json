@@ -1,20 +1,20 @@
 {
-  "name": "scikit_video",
-  "package": "scikit-video",
-  "version": "1.0.0",
-  "title": "مكتبة scikit_video — مكتبة skvideo للغة APL للغة APL",
-  "description": "مكتبة skvideo للغة APL. كلمات عربية للغة APL تلف حزمة skvideo.",
-  "entry": "scikit_video_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scikit-video"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scikit_video"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scikit_video"
+ "name": "scikit_video",
+ "package": "scikit-video",
+ "version": "1.0.0",
+ "title": "مكتبة scikit_video للغة APL",
+ "description": "مكتبة skvideo للغة APL. كلمات عربية للغة APL تلف حزمة skvideo.",
+ "entry": "scikit_video_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scikit-video"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scikit_video"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scikit_video"
 }
