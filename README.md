@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة scikit_video للغة APL
 
 مكتبة skvideo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skvideo`.
